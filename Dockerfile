@@ -1,1 +1,4 @@
-FROM nginx:alpine
+//FROM nginx:alpine
+
+FROM httpd:alpine
+
